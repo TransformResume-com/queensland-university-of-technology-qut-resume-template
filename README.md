@@ -10,6 +10,14 @@
 
 A one-page resume for students and graduates of the Queensland University of Technology in Brisbane, Queensland, applying in software and IT: education, experience, projects and technical skills. Single column, easy to read and friendly to applicant tracking systems. Edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Queensland University of Technology (QUT) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Queensland University of Technology resume template, Queensland University of Technology resume, Queensland University of Technology CV, QUT resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
